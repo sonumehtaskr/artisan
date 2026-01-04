@@ -1,0 +1,55 @@
+# Node.js
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.test
+.env.local
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Dependency directories
+bower_components/
+
+# Build directories
+dist/
+build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Jest test result files
+jest-test-results.json
+
+# Next.js build output
+.next/
+
+# Parcel-bundler cache
+.cache/
+
+# SvelteKit output
+.svelte-kit/
+
+# Tye (for .NET applications)
+.tye/
+
+# Temporary files
+*.swp
+*.swo
+*.bak
+*.tmp
